@@ -2,7 +2,7 @@
   "version" : "1.9.2",
   "executable" : {
     "TYPE" : "ShellScriptExecutable",
-    "script" : "echo \"21-12-2026\"",
+    "script" : "echo \"22-12-2026\"",
     "v1Compatible" : false
   },
   "skipIfNoAdmissionForOrderDay" : false,
@@ -12,6 +12,6 @@
   "failOnErrWritten" : false,
   "warnOnErrWritten" : false,
   "arguments" : { },
-  "hash" : "8ebdda17e656de7e6a2dee5fdd482d7975531a9da3c379f3d1c987f13b3d428a",
+  "hash" : "3751604f10e35f7bb2d8af62b11af760c8e141127cc19f47d9ba6fc8ded07255",
   "isNotRestartable" : false
 }
